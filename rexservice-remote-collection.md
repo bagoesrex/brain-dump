@@ -2,7 +2,7 @@
 
 ## Main Tools
 
-- [MainTools](https://drive.google.com/file/d/1nqSZKjMvcJeGgEussVna-1TGw6bEkacU/view?usp=drive_link) - Remote desktop alternatif AnyDesk/TeamViewer yang ringan.
+- [MainTools](https://drive.google.com/file/d/1nqSZKjMvcJeGgEussVna-1TGw6bEkacU/view?usp=drive_link) - Paket bundel tool dan utilitas utama pribadi untuk kebutuhan remote service.
 
 ## Remote Desktop & USB Passthrough
 
@@ -16,6 +16,7 @@
 - [Fastboot & ADB (Platform Tools)](https://developer.android.com/tools/releases/platform-tools) - Google official binaries.
 - [UsbDk](https://github.com/daynix/UsbDk/releases) - Controller level USB capture (dibutuhkan MTK Client / exploit BROM).
 - [libusb-win32 filter installer](https://sourceforge.net/projects/libusb-win32/) - Filter driver untuk BROM bypass / Mediatek payload.
+- [ADB Driver R13](https://drive.google.com/file/d/1iH87Vt2YCY_15-5nDj3zthsEoCO_mgW2) - Universal ADB driver installer untuk deteksi perangkat Android di Windows.
 
 ## Flashing & Brand Specific Tools
 
@@ -48,8 +49,3 @@
 - [Xiaomi Firmware Updater](https://xiaomifirmwareupdater.com/) - Arsip Fastboot & Recovery ROM Xiaomi/Redmi/POCO.
 - [Lolinet Mirrors](https://mirrors.lolinet.com/) - Arsip firmware Motorola, Lenovo, dan brand lainnya.
 - [HalabTech Support](https://support.halabtech.com/) - Database firmware, cert, dan dump file teknisi.
-
-## SOP & Checklists Singkat
-
-- **Pre-Check**: Pastikan baterai minimal 50%, kabel original/data (bukan hanya charge), port USB belakang PC (bukan hub).
-- **Setup Client**: Install driver yang sesuai -> Pasang USB Redirector (Client mode) -> Connect ke IP teknisi.
