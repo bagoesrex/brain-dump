@@ -13,3 +13,7 @@
 
 - [Steal Like an Artist](https://welib.gl/md5/6daab4fe31da00ff0d741a92f3cec9dc) - Austin Kleon. Panduan praktis merawat kreativitas di era digital melalui kurasi dan pengolahan ide.
 - [The 14 Habits of Highly Productive Developers](https://welib.gl/md5/811299214af1c9ec2545d8590436e121) - Zeno Rocha. Kebiasaan dan pola kerja efektif untuk meningkatkan produktivitas serta fokus seorang software engineer.
+
+## Pemrograman & Teknologi
+
+- [The Rust Programming Language](https://doc.rust-lang.org/book/) - Steve Klabnik, Carol Nichols, & Chris Krycho. Panduan resmi bahasa pemrograman Rust dari konsep dasar hingga pemrograman tingkat lanjut.
