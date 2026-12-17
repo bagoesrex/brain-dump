@@ -13,6 +13,7 @@
 
 - [Steal Like an Artist](https://welib.gl/md5/6daab4fe31da00ff0d741a92f3cec9dc) - Austin Kleon. Panduan praktis merawat kreativitas di era digital melalui kurasi dan pengolahan ide.
 - [The 14 Habits of Highly Productive Developers](https://welib.gl/md5/811299214af1c9ec2545d8590436e121) - Zeno Rocha. Kebiasaan dan pola kerja efektif untuk meningkatkan produktivitas serta fokus seorang software engineer.
+- [Make Time: How to Focus on What Matters Every Day](https://welib.gl/md5/671db6d2c01cbc5a8cdbdf6fff74a37f) - Jake Knapp & John Zeratsky. Strategi harian untuk memilih satu hal penting (highlight), mengatur energi, dan menjinakkan distraksi agar fokus pada yang benar-benar berarti.
 
 ## Pemrograman & Teknologi
 
