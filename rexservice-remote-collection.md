@@ -23,6 +23,7 @@
 ### Qualcomm
 - [QFIL / QPST](https://qpsttool.com/) - Tool official Qualcomm untuk flash firehose rawprogram/patch.
 - [Mi Flash Tool](https://xiaomiflashtool.com/) - Flashing fastboot ROM resmi Xiaomi Qualcomm.
+- [miflash_unlock_en_7_6_727_43](https://drive.google.com/file/d/1LZjpE_vhbuu288_dS1TL7QmKZM1PzBkz/view?usp=sharing) - Tool unlock bootloader resmi Xiaomi (Mi Unlock).
 
 ### MediaTek
 - [SP Flash Tool](https://spflashtool.com/) - Flashing scatter firmware MTK.
